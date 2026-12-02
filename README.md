@@ -39,4 +39,4 @@ Secondary Major in Artificial Intelligence & Data Analytics
 
 ---
 
-Hong Kong · [Portfolio](https://genevieveyeung.github.io/) · [LinkedIn](https://www.linkedin.com/in/siu-kwun-yeung-114b4b2b7) · [Email](mailto:genevieveyeung@gmail.com)
+Hong Kong · [Portfolio](https://genevieveyeung.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/siu-kwun-yeung-114b4b2b7) · [Email](mailto:genevieveyeung@gmail.com)
