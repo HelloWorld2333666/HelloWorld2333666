@@ -1,6 +1,6 @@
 # Genevieve Yeung
 
-AI · Data Analytics · Automation · Financial Research
+AI · Data Analytics · Workflow Automation · Financial Research（Risk Management）
 
 ## Education
 
