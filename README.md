@@ -17,9 +17,7 @@ Secondary Major in Artificial Intelligence & Data Analytics
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB-BF672E?style=flat)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat)
-![VBA](https://img.shields.io/badge/VBA-217346?style=flat)
 
 **AI & Data Engineering**
 
